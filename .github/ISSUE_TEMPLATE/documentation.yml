@@ -1,0 +1,19 @@
+---
+name: Documentation improvement
+about: Suggest improvements to documentation
+title: "[DOCS] "
+labels: ["documentation", "status: needs triage"]
+assignees: ""
+---
+
+## What documentation needs improvement?
+- [ ] README.md
+- [ ] CONTRIBUTING.md
+- [ ] Code docstrings
+- [ ] Other: ___________
+
+## Description
+What is unclear, missing, or could be improved?
+
+## Suggested change
+If you have a specific improvement in mind, describe it here.
